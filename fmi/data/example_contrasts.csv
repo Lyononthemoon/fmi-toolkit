@@ -1,0 +1,8 @@
+a,b,label
+8C2A,8S2A,protein @ 8:2
+2C8A,2S8A,protein @ 2:8
+2C8AC,2S8AC,protein @ 2:8 in-situ
+8C2A,2C8A,ratio @ SC
+8S2A,2S8A,ratio @ SPI
+2C8A,2C8AC,strategy @ SC
+2S8A,2S8AC,strategy @ SPI

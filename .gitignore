@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*_report.xlsx
+report.xlsx
+inputs_template.csv
+contrasts_template.csv

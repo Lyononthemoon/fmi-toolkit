@@ -1,0 +1,2 @@
+# optional -- xlsx input reading and xlsx report output (CSV fallback is built-in)
+openpyxl>=3.0
